@@ -1,0 +1,1 @@
+Pretty much a Gemini generated script so I can extract all my YT thumbnails, since I need this for a stream
